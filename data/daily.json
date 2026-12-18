@@ -17672,6 +17672,315 @@
      "redirected": 4
     }
    }
+  },
+  "2026-12-18": {
+   "2conv": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {},
+    "msSum": 833,
+    "name": "2conv",
+    "states": {
+     "repurposed": 1
+    }
+   },
+   "cnvmp3": {
+    "answered": 0,
+    "checks": 1,
+    "codes": {
+     "gaierror": 1
+    },
+    "finalHosts": {},
+    "msSum": 93,
+    "name": "CnvMP3",
+    "states": {
+     "down": 1
+    }
+   },
+   "cobalt": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {},
+    "msSum": 300,
+    "name": "cobalt",
+    "states": {
+     "repurposed": 1
+    }
+   },
+   "ezmp3": {
+    "answered": 0,
+    "checks": 1,
+    "codes": {
+     "gaierror": 1
+    },
+    "finalHosts": {},
+    "msSum": 48,
+    "name": "EzMP3",
+    "states": {
+     "down": 1
+    }
+   },
+   "flvto": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {},
+    "msSum": 486,
+    "name": "FLVTO",
+    "states": {
+     "repurposed": 1
+    }
+   },
+   "klickaud": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {},
+    "msSum": 1397,
+    "name": "KlickAud",
+    "states": {
+     "up": 1
+    }
+   },
+   "loader": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {},
+    "msSum": 224,
+    "name": "Loader.to",
+    "states": {
+     "up": 1
+    }
+   },
+   "mp3juices": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {
+     "tubidy.cc": 1
+    },
+    "msSum": 1187,
+    "name": "MP3Juices",
+    "states": {
+     "redirected": 1
+    }
+   },
+   "musicaldown": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {},
+    "msSum": 189,
+    "name": "MusicallyDown",
+    "states": {
+     "up": 1
+    }
+   },
+   "notube": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {},
+    "msSum": 267,
+    "name": "NoTube",
+    "states": {
+     "up": 1
+    }
+   },
+   "onlinevideoconverter": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {
+     "google.com": 1
+    },
+    "msSum": 425,
+    "name": "OnlineVideoConverter",
+    "states": {
+     "redirected": 1
+    }
+   },
+   "savefrom": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {},
+    "msSum": 1398,
+    "name": "SaveFrom.net",
+    "states": {
+     "up": 1
+    }
+   },
+   "savetik": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {},
+    "msSum": 167,
+    "name": "SaveTik",
+    "states": {
+     "up": 1
+    }
+   },
+   "savetube": {
+    "answered": 0,
+    "checks": 1,
+    "codes": {
+     "gaierror": 1
+    },
+    "finalHosts": {},
+    "msSum": 31,
+    "name": "SaveTube",
+    "states": {
+     "down": 1
+    }
+   },
+   "sclouddownloader": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {},
+    "msSum": 379,
+    "name": "Scloud Downloader",
+    "states": {
+     "up": 1
+    }
+   },
+   "snaptik": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {},
+    "msSum": 200,
+    "name": "SnapTik",
+    "states": {
+     "up": 1
+    }
+   },
+   "soundcloudmp3": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {
+     "soundcloud.4kdownload.com": 1
+    },
+    "msSum": 548,
+    "name": "SoundCloudMP3.org",
+    "states": {
+     "redirected": 1
+    }
+   },
+   "ssstik": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {},
+    "msSum": 221,
+    "name": "SSSTik",
+    "states": {
+     "up": 1
+    }
+   },
+   "tiktokio": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {},
+    "msSum": 110,
+    "name": "TikTokio",
+    "states": {
+     "up": 1
+    }
+   },
+   "x2download": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {},
+    "msSum": 165,
+    "name": "X2Download",
+    "states": {
+     "repurposed": 1
+    }
+   },
+   "y2mate": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {},
+    "msSum": 272,
+    "name": "Y2Mate",
+    "states": {
+     "notice": 1
+    }
+   },
+   "yt1s": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {},
+    "msSum": 130,
+    "name": "YT1s",
+    "states": {
+     "notice": 1
+    }
+   },
+   "ytmp3": {
+    "answered": 1,
+    "checks": 1,
+    "codes": {
+     "200": 1
+    },
+    "finalHosts": {
+     "v1.yt-to-mp3.cc": 1
+    },
+    "msSum": 2430,
+    "name": "YTMP3",
+    "states": {
+     "redirected": 1
+    }
+   }
   }
  },
  "since": "2026-10-19"
