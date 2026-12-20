@@ -51,7 +51,7 @@ _Last checked 2026-12-20 19:20 UTC from GitHub Actions. Each name links to our p
 
 A faster live feed (every 10 minutes, from a server in Canada) is at `https://audiofetcher.com/status/converters.json`, and the explanation pages are at **[audiofetcher.com/alternatives](https://audiofetcher.com/alternatives/)**.
 
-**Monthly reports:** [audiofetcher.com/reports](https://audiofetcher.com/reports/) sums up which converters worked, moved or disappeared each month. Latest: [State of YouTube Converters, November 2026](https://audiofetcher.com/reports/youtube-converters-2026-11/) ([CSV](https://audiofetcher.com/reports/youtube-converters-2026-11/data.csv)).
+**Monthly reports:** [audiofetcher.com/reports](https://audiofetcher.com/reports/) sums up which converters worked, moved or disappeared each month. <!-- report:start -->Latest: [State of YouTube Converters, November 2026](https://audiofetcher.com/reports/youtube-converters-2026-11/) ([CSV](https://audiofetcher.com/reports/youtube-converters-2026-11/data.csv)).<!-- report:end -->
 
 ## Run it yourself
 

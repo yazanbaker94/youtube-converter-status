@@ -16,13 +16,14 @@ A certificate we can't verify is retried without verification and reported as tl
 Writes (paths relative to this file unless overridden):
   data/latest.json   the current state of every site plus 24-hour uptime
   data/daily.json    per-day counts per site (checks, answered, states, HTTP codes, redirect targets)
-  README.md          the table between the status markers
+  README.md          the table between the status markers, and the link to the newest monthly report
 
 The same checker runs every 10 minutes for the live pages at https://audiofetcher.com/alternatives/
 Code: MIT. Data: CC BY 4.0, credit "AudioFetcher (audiofetcher.com)".
 """
 from __future__ import annotations
 
+import calendar
 import json
 import os
 import re
@@ -227,16 +228,41 @@ def readme_table(payload: dict) -> str:
             f"[audiofetcher.com/alternatives](https://audiofetcher.com/alternatives/)._\n\n" + "\n".join(rows))
 
 
+def latest_report(now: int) -> str:
+    """The README line for the newest monthly report that is online. A month's report comes out on the 1st of the
+    next month, so last month's is asked for first, then the ones before. "" when none answers: the line then stays."""
+    year, month = time.gmtime(now)[:2]
+    for _ in range(3):
+        year, month = (year - 1, 12) if month == 1 else (year, month - 1)
+        url = f"https://audiofetcher.com/reports/youtube-converters-{year}-{month:02d}/"
+        try:
+            request = urllib.request.Request(url, method="HEAD", headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+                if response.status == 200 and response.geturl() == url:
+                    return (f"Latest: [State of YouTube Converters, {calendar.month_name[month]} {year}]({url}) "
+                            f"([CSV]({url}data.csv)).")
+        except (OSError, ValueError):
+            continue
+    return ""
+
+
+def between(text: str, start: str, end: str, inner: str) -> str:
+    if not inner or start not in text or end not in text:
+        return text
+    head, rest = text.split(start, 1)
+    _, tail = rest.split(end, 1)
+    return f"{head}{start}{inner}{end}{tail}"
+
+
 def update_readme(payload: dict) -> None:
     try:
         text = README.read_text(encoding="utf-8")
     except OSError:
         return
-    start, end = "<!-- status:start -->", "<!-- status:end -->"
-    if start in text and end in text:
-        head, rest = text.split(start, 1)
-        _, tail = rest.split(end, 1)
-        write(README, f"{head}{start}\n{readme_table(payload)}\n{end}{tail}")
+    new = between(text, "<!-- status:start -->", "<!-- status:end -->", f"\n{readme_table(payload)}\n")
+    new = between(new, "<!-- report:start -->", "<!-- report:end -->", latest_report(payload["checkedAt"]))
+    if new != text:
+        write(README, new)
 
 
 def main() -> None:
