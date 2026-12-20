@@ -5,7 +5,7 @@ Y2Mate, YTMP3, CnvMP3, SaveFrom and the rest come and go: domains move, get seiz
 ## Status right now
 
 <!-- status:start -->
-_Last checked 2026-12-20 05:02 UTC from GitHub Actions. Each name links to a page explaining what that site's errors mean and what happened to it. Live every 10 minutes: [audiofetcher.com/alternatives](https://audiofetcher.com/alternatives/)._
+_Last checked 2026-12-20 12:19 UTC from GitHub Actions. Each name links to a page explaining what that site's errors mean and what happened to it. Live every 10 minutes: [audiofetcher.com/alternatives](https://audiofetcher.com/alternatives/)._
 
 | Site | Status right now | Answered (24 h) | Details |
 |---|---|---|---|
@@ -16,7 +16,7 @@ _Last checked 2026-12-20 05:02 UTC from GitHub Actions. Each name links to a pag
 | [Y2Mate](https://audiofetcher.com/alternatives/y2mate-shut-down/) | ⛔ shutdown notice | 100.0% | HTTP 200 |
 | [YT1s](https://audiofetcher.com/alternatives/yt1s-shut-down/) | ⛔ shutdown notice | 100.0% | HTTP 200 |
 | [Loader.to](https://audiofetcher.com/alternatives/loader-not-working/) | ✅ answering | 100.0% | HTTP 200 |
-| [MP3Juices](https://audiofetcher.com/alternatives/mp3juices-not-working/) | ↪️ redirects | 80.0% | → tubidy.cc |
+| [MP3Juices](https://audiofetcher.com/alternatives/mp3juices-not-working/) | ↪️ redirects | 100.0% | → tubidy.cc |
 | [FLVTO](https://audiofetcher.com/alternatives/flvto-not-working/) | 🚫 no longer a converter | 100.0% | HTTP 200 |
 | [2conv](https://audiofetcher.com/alternatives/2conv-not-working/) | 🚫 no longer a converter | 100.0% | HTTP 200 |
 | [OnlineVideoConverter](https://audiofetcher.com/alternatives/onlinevideoconverter-shut-down/) | ↪️ redirects | 100.0% | → google.com |
@@ -28,7 +28,7 @@ _Last checked 2026-12-20 05:02 UTC from GitHub Actions. Each name links to a pag
 | [SSSTik](https://audiofetcher.com/alternatives/ssstik-not-working/) | ✅ answering | 100.0% | HTTP 200 |
 | [SaveTik](https://audiofetcher.com/alternatives/savetik-not-working/) | ✅ answering | 100.0% | HTTP 200 |
 | [MusicallyDown](https://audiofetcher.com/alternatives/musicaldown-not-working/) | ✅ answering | 100.0% | HTTP 200 |
-| [TikTokio](https://audiofetcher.com/alternatives/tiktokio-not-working/) | ✅ answering | 100.0% | HTTP 200 |
+| [TikTokio](https://audiofetcher.com/alternatives/tiktokio-not-working/) | ❌ not answering | 80.0% | timed out |
 | [KlickAud](https://audiofetcher.com/alternatives/klickaud-not-working/) | ✅ answering | 100.0% | HTTP 200 |
 | [SoundCloudMP3.org](https://audiofetcher.com/alternatives/soundcloudmp3-not-working/) | ↪️ redirects | 100.0% | → soundcloud.4kdownload.com |
 | [Scloud Downloader](https://audiofetcher.com/alternatives/sclouddownloader-not-working/) | ✅ answering | 100.0% | HTTP 200 |
