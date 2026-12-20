@@ -18300,315 +18300,317 @@
   },
   "2026-12-20": {
    "2conv": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {},
-    "msSum": 2009,
+    "msSum": 2665,
     "name": "2conv",
     "states": {
-     "repurposed": 4
+     "repurposed": 5
     }
    },
    "cnvmp3": {
     "answered": 0,
-    "checks": 4,
+    "checks": 5,
     "codes": {
-     "gaierror": 4
+     "gaierror": 5
     },
     "finalHosts": {},
-    "msSum": 356,
+    "msSum": 416,
     "name": "CnvMP3",
     "states": {
-     "down": 4
+     "down": 5
     }
    },
    "cobalt": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {},
-    "msSum": 415,
+    "msSum": 519,
     "name": "cobalt",
     "states": {
-     "repurposed": 4
+     "repurposed": 5
     }
    },
    "ezmp3": {
     "answered": 0,
-    "checks": 4,
+    "checks": 5,
     "codes": {
-     "gaierror": 4
+     "gaierror": 5
     },
     "finalHosts": {},
-    "msSum": 207,
+    "msSum": 248,
     "name": "EzMP3",
     "states": {
-     "down": 4
+     "down": 5
     }
    },
    "flvto": {
     "answered": 4,
-    "checks": 4,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 4,
+     "SSLError": 1
     },
     "finalHosts": {},
-    "msSum": 805,
+    "msSum": 973,
     "name": "FLVTO",
     "states": {
+     "down": 1,
      "repurposed": 4
     }
    },
    "klickaud": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {},
-    "msSum": 3759,
+    "msSum": 4798,
     "name": "KlickAud",
     "states": {
-     "up": 4
+     "up": 5
     }
    },
    "loader": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {},
-    "msSum": 580,
+    "msSum": 823,
     "name": "Loader.to",
     "states": {
-     "up": 4
+     "up": 5
     }
    },
    "mp3juices": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {
-     "tubidy.cc": 4
+     "tubidy.cc": 5
     },
-    "msSum": 966,
+    "msSum": 1392,
     "name": "MP3Juices",
     "states": {
-     "redirected": 4
+     "redirected": 5
     }
    },
    "musicaldown": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {},
-    "msSum": 1414,
+    "msSum": 2023,
     "name": "MusicallyDown",
     "states": {
-     "up": 4
+     "up": 5
     }
    },
    "notube": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {},
-    "msSum": 944,
+    "msSum": 1282,
     "name": "NoTube",
     "states": {
-     "up": 4
+     "up": 5
     }
    },
    "onlinevideoconverter": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {
-     "google.com": 4
+     "google.com": 5
     },
-    "msSum": 1039,
+    "msSum": 1355,
     "name": "OnlineVideoConverter",
     "states": {
-     "redirected": 4
+     "redirected": 5
     }
    },
    "savefrom": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {},
-    "msSum": 4239,
+    "msSum": 5649,
     "name": "SaveFrom.net",
     "states": {
-     "up": 4
+     "up": 5
     }
    },
    "savetik": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {},
-    "msSum": 673,
+    "msSum": 886,
     "name": "SaveTik",
     "states": {
-     "up": 4
+     "up": 5
     }
    },
    "savetube": {
     "answered": 0,
-    "checks": 4,
+    "checks": 5,
     "codes": {
-     "gaierror": 4
+     "gaierror": 5
     },
     "finalHosts": {},
-    "msSum": 283,
+    "msSum": 343,
     "name": "SaveTube",
     "states": {
-     "down": 4
+     "down": 5
     }
    },
    "sclouddownloader": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {},
-    "msSum": 562,
+    "msSum": 818,
     "name": "Scloud Downloader",
     "states": {
-     "up": 4
+     "up": 5
     }
    },
    "snaptik": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {},
-    "msSum": 874,
+    "msSum": 1182,
     "name": "SnapTik",
     "states": {
-     "up": 4
+     "up": 5
     }
    },
    "soundcloudmp3": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {
-     "soundcloud.4kdownload.com": 3
+     "soundcloud.4kdownload.com": 4
     },
-    "msSum": 2961,
+    "msSum": 4095,
     "name": "SoundCloudMP3.org",
     "states": {
-     "redirected": 3,
+     "redirected": 4,
      "up": 1
     }
    },
    "ssstik": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {},
-    "msSum": 456,
+    "msSum": 611,
     "name": "SSSTik",
     "states": {
-     "up": 4
+     "up": 5
     }
    },
    "tiktokio": {
-    "answered": 3,
-    "checks": 4,
+    "answered": 4,
+    "checks": 5,
     "codes": {
-     "200": 3,
+     "200": 4,
      "TimeoutError": 1
     },
     "finalHosts": {},
-    "msSum": 12290,
+    "msSum": 12449,
     "name": "TikTokio",
     "states": {
      "down": 1,
-     "up": 3
+     "up": 4
     }
    },
    "x2download": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {},
-    "msSum": 510,
+    "msSum": 701,
     "name": "X2Download",
     "states": {
-     "repurposed": 4
+     "repurposed": 5
     }
    },
    "y2mate": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {},
-    "msSum": 1718,
+    "msSum": 2230,
     "name": "Y2Mate",
     "states": {
-     "notice": 3,
+     "notice": 4,
      "up": 1
     }
    },
    "yt1s": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {},
-    "msSum": 1188,
+    "msSum": 1592,
     "name": "YT1s",
     "states": {
-     "notice": 3,
+     "notice": 4,
      "up": 1
     }
    },
    "ytmp3": {
-    "answered": 4,
-    "checks": 4,
+    "answered": 5,
+    "checks": 5,
     "codes": {
-     "200": 4
+     "200": 5
     },
     "finalHosts": {
-     "yt-to-mp3.cc": 4
+     "yt-to-mp3.cc": 5
     },
-    "msSum": 4978,
+    "msSum": 6404,
     "name": "YTMP3",
     "states": {
-     "redirected": 4
+     "redirected": 5
     }
    }
   }

@@ -1,5 +1,5 @@
 {
- "checkedAt": 1797794415,
+ "checkedAt": 1797804155,
  "from": "GitHub Actions",
  "targets": {
   "cnvmp3": {
@@ -7,279 +7,279 @@
    "domain": "cnvmp3.com",
    "state": "down",
    "code": 0,
-   "ms": 83,
+   "ms": 60,
    "finalHost": "",
    "error": "gaierror",
    "tls": "",
    "uptime24h": 0.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "notube": {
    "name": "NoTube",
    "domain": "notube.net",
    "state": "up",
    "code": 200,
-   "ms": 210,
+   "ms": 338,
    "finalHost": "",
    "error": "",
    "tls": "",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "savefrom": {
    "name": "SaveFrom.net",
    "domain": "savefrom.net",
    "state": "up",
    "code": 200,
-   "ms": 1090,
+   "ms": 1410,
    "finalHost": "",
    "error": "",
    "tls": "",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "ytmp3": {
    "name": "YTMP3",
    "domain": "ytmp3.cc",
    "state": "redirected",
    "code": 200,
-   "ms": 1065,
+   "ms": 1426,
    "finalHost": "yt-to-mp3.cc",
    "error": "",
    "tls": "",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "y2mate": {
    "name": "Y2Mate",
    "domain": "y2mate.com",
    "state": "notice",
    "code": 200,
-   "ms": 429,
+   "ms": 512,
    "finalHost": "",
    "error": "",
    "tls": "untrusted",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "yt1s": {
    "name": "YT1s",
    "domain": "yt1s.com",
    "state": "notice",
    "code": 200,
-   "ms": 280,
+   "ms": 404,
    "finalHost": "",
    "error": "",
    "tls": "",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "loader": {
    "name": "Loader.to",
    "domain": "loader.to",
    "state": "up",
    "code": 200,
-   "ms": 121,
+   "ms": 243,
    "finalHost": "",
    "error": "",
    "tls": "",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "mp3juices": {
    "name": "MP3Juices",
    "domain": "mp3juices.cc",
    "state": "redirected",
    "code": 200,
-   "ms": 190,
+   "ms": 426,
    "finalHost": "tubidy.cc",
    "error": "",
    "tls": "",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "flvto": {
    "name": "FLVTO",
    "domain": "flvto.biz",
-   "state": "repurposed",
-   "code": 200,
-   "ms": 125,
+   "state": "down",
+   "code": 0,
+   "ms": 168,
    "finalHost": "",
-   "error": "",
-   "tls": "untrusted",
-   "uptime24h": 100.0,
-   "checks24h": 5
+   "error": "SSLError",
+   "tls": "",
+   "uptime24h": 83.3,
+   "checks24h": 6
   },
   "2conv": {
    "name": "2conv",
    "domain": "2conv.com",
    "state": "repurposed",
    "code": 200,
-   "ms": 504,
+   "ms": 656,
    "finalHost": "",
    "error": "",
    "tls": "",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "onlinevideoconverter": {
    "name": "OnlineVideoConverter",
    "domain": "onlinevideoconverter.com",
    "state": "redirected",
    "code": 200,
-   "ms": 221,
+   "ms": 316,
    "finalHost": "google.com",
    "error": "",
    "tls": "",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "cobalt": {
    "name": "cobalt",
    "domain": "cobalt.tools",
    "state": "repurposed",
    "code": 200,
-   "ms": 150,
+   "ms": 104,
    "finalHost": "",
    "error": "",
    "tls": "",
    "youtube": false,
    "reason": "no-youtube",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "ezmp3": {
    "name": "EzMP3",
    "domain": "ezmp3.cc",
    "state": "down",
    "code": 0,
-   "ms": 39,
+   "ms": 41,
    "finalHost": "",
    "error": "gaierror",
    "tls": "",
    "uptime24h": 0.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "savetube": {
    "name": "SaveTube",
    "domain": "savetube.me",
    "state": "down",
    "code": 0,
-   "ms": 14,
+   "ms": 60,
    "finalHost": "",
    "error": "gaierror",
    "tls": "",
    "uptime24h": 0.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "x2download": {
    "name": "X2Download",
    "domain": "x2download.app",
    "state": "repurposed",
    "code": 200,
-   "ms": 159,
+   "ms": 191,
    "finalHost": "",
    "error": "",
    "tls": "",
    "reason": "no-youtube",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "snaptik": {
    "name": "SnapTik",
    "domain": "snaptik.app",
    "state": "up",
    "code": 200,
-   "ms": 257,
+   "ms": 308,
    "finalHost": "",
    "error": "",
    "tls": "",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "ssstik": {
    "name": "SSSTik",
    "domain": "ssstik.io",
    "state": "up",
    "code": 200,
-   "ms": 126,
+   "ms": 155,
    "finalHost": "",
    "error": "",
    "tls": "",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "savetik": {
    "name": "SaveTik",
    "domain": "savetik.co",
    "state": "up",
    "code": 200,
-   "ms": 115,
+   "ms": 213,
    "finalHost": "",
    "error": "",
    "tls": "",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "musicaldown": {
    "name": "MusicallyDown",
    "domain": "musicaldown.com",
    "state": "up",
    "code": 200,
-   "ms": 110,
+   "ms": 609,
    "finalHost": "",
    "error": "",
    "tls": "",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "tiktokio": {
    "name": "TikTokio",
    "domain": "tiktokio.com",
    "state": "up",
    "code": 200,
-   "ms": 88,
+   "ms": 159,
    "finalHost": "",
    "error": "",
    "tls": "",
-   "uptime24h": 80.0,
-   "checks24h": 5
+   "uptime24h": 83.3,
+   "checks24h": 6
   },
   "klickaud": {
    "name": "KlickAud",
    "domain": "klickaud.org",
    "state": "up",
    "code": 200,
-   "ms": 839,
+   "ms": 1039,
    "finalHost": "",
    "error": "",
    "tls": "",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "soundcloudmp3": {
    "name": "SoundCloudMP3.org",
    "domain": "soundcloudmp3.org",
    "state": "redirected",
    "code": 200,
-   "ms": 849,
+   "ms": 1134,
    "finalHost": "soundcloud.4kdownload.com",
    "error": "",
    "tls": "",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   },
   "sclouddownloader": {
    "name": "Scloud Downloader",
    "domain": "sclouddownloader.net",
    "state": "up",
    "code": 200,
-   "ms": 107,
+   "ms": 256,
    "finalHost": "",
    "error": "",
    "tls": "",
    "uptime24h": 100.0,
-   "checks24h": 5
+   "checks24h": 6
   }
  },
  "license": "CC BY 4.0, credit AudioFetcher (https://audiofetcher.com/alternatives/)"
