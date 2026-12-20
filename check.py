@@ -46,6 +46,7 @@ HISTORY_SEC = 24 * 3600
 DAILY_DAYS = 400
 TIMEOUT = 12
 USER_AGENT = "Mozilla/5.0 (compatible; ConverterStatus/1.0; +https://github.com/yazanbaker94/youtube-converter-status)"
+# name, address checked, and its page under audiofetcher.com/alternatives/ ("" = no page of its own, the overview is linked)
 TARGETS = {
     "cnvmp3": ("CnvMP3", "https://cnvmp3.com/", "cnvmp3-not-working"),
     "notube": ("NoTube", "https://notube.net/", "notube-not-working"),
@@ -54,23 +55,23 @@ TARGETS = {
     "y2mate": ("Y2Mate", "https://y2mate.com/", "y2mate-shut-down"),
     "yt1s": ("YT1s", "https://yt1s.com/", "yt1s-shut-down"),
     "loader": ("Loader.to", "https://loader.to/", "loader-not-working"),
-    "mp3juices": ("MP3Juices", "https://mp3juices.cc/", "mp3juices-not-working"),
+    "mp3juices": ("MP3Juices", "https://mp3juices.cc/", ""),
     "flvto": ("FLVTO", "https://flvto.biz/", "flvto-not-working"),
     "2conv": ("2conv", "https://2conv.com/", "2conv-not-working"),
-    "onlinevideoconverter": ("OnlineVideoConverter", "https://onlinevideoconverter.com/", "onlinevideoconverter-shut-down"),
+    "onlinevideoconverter": ("OnlineVideoConverter", "https://onlinevideoconverter.com/", ""),
     "cobalt": ("cobalt", "https://cobalt.tools/", "cobalt-not-working"),
-    "ezmp3": ("EzMP3", "https://ezmp3.cc/", "ezmp3-not-working"),
-    "savetube": ("SaveTube", "https://savetube.me/", "savetube-not-working"),
+    "ezmp3": ("EzMP3", "https://ezmp3.cc/", ""),
+    "savetube": ("SaveTube", "https://savetube.me/", ""),
     "x2download": ("X2Download", "https://x2download.app/", "x2download-not-working"),
     # TikTok and SoundCloud downloaders (added 2026-10-26).
     "snaptik": ("SnapTik", "https://snaptik.app/", "snaptik-not-working"),
     "ssstik": ("SSSTik", "https://ssstik.io/", "ssstik-not-working"),
     "savetik": ("SaveTik", "https://savetik.co/", "savetik-not-working"),
-    "musicaldown": ("MusicallyDown", "https://musicaldown.com/", "musicaldown-not-working"),
-    "tiktokio": ("TikTokio", "https://tiktokio.com/", "tiktokio-not-working"),
+    "musicaldown": ("MusicallyDown", "https://musicaldown.com/", ""),
+    "tiktokio": ("TikTokio", "https://tiktokio.com/", ""),
     "klickaud": ("KlickAud", "https://klickaud.org/", "klickaud-not-working"),
-    "soundcloudmp3": ("SoundCloudMP3.org", "https://soundcloudmp3.org/", "soundcloudmp3-not-working"),
-    "sclouddownloader": ("Scloud Downloader", "https://sclouddownloader.net/", "sclouddownloader-not-working"),
+    "soundcloudmp3": ("SoundCloudMP3.org", "https://soundcloudmp3.org/", ""),
+    "sclouddownloader": ("Scloud Downloader", "https://sclouddownloader.net/", ""),
 }
 # Sites that publish which services they accept. If the site answers but YouTube is missing from that list, it is
 # "repurposed" with reason "no-youtube" (cobalt.tools dropped YouTube; its API root lists the supported services).
@@ -217,11 +218,12 @@ def readme_table(payload: dict) -> str:
         errors = {"gaierror": "domain no longer exists (DNS)", "timeout": "timed out", "TimeoutError": "timed out",
                   "ConnectionRefusedError": "connection refused", "ConnectionResetError": "connection reset"}
         detail = f"→ {t['finalHost']}" if t["finalHost"] else (f"HTTP {t['code']}" if t["code"] else errors.get(t["error"], t["error"]))
-        page = f"https://audiofetcher.com/alternatives/{TARGETS[key][2]}/"
+        slug = TARGETS[key][2]
+        page = f"https://audiofetcher.com/alternatives/{slug}/" if slug else "https://audiofetcher.com/alternatives/"
         label = "🚫 no YouTube support" if t.get("reason") == "no-youtube" else LABELS.get(t["state"], t["state"])
         rows.append(f"| [{t['name']}]({page}) | {label} | {t['uptime24h']}% | {detail} |")
-    return (f"_Last checked {checked} from {VANTAGE}. Each name links to a page explaining what that site's errors "
-            f"mean and what happened to it. Live every 10 minutes: "
+    return (f"_Last checked {checked} from {VANTAGE}. Each name links to our page about that site, or to the "
+            f"overview of all of them. Live every 10 minutes: "
             f"[audiofetcher.com/alternatives](https://audiofetcher.com/alternatives/)._\n\n" + "\n".join(rows))
 
 
