@@ -5,7 +5,7 @@ Y2Mate, YTMP3, CnvMP3, SaveFrom and the rest come and go: domains move, get seiz
 ## Status right now
 
 <!-- status:start -->
-_Last checked 2026-12-21 21:04 UTC from GitHub Actions. Each name links to our page about that site, or to the overview of all of them. Live every 10 minutes: [audiofetcher.com/alternatives](https://audiofetcher.com/alternatives/)._
+_Last checked 2026-12-22 02:40 UTC from GitHub Actions. Each name links to our page about that site, or to the overview of all of them. Live every 10 minutes: [audiofetcher.com/alternatives](https://audiofetcher.com/alternatives/)._
 
 | Site | Status right now | Answered (24 h) | Details |
 |---|---|---|---|
@@ -17,7 +17,7 @@ _Last checked 2026-12-21 21:04 UTC from GitHub Actions. Each name links to our p
 | [YT1s](https://audiofetcher.com/alternatives/yt1s-shut-down/) | ⛔ shutdown notice | 100.0% | HTTP 200 |
 | [Loader.to](https://audiofetcher.com/alternatives/loader-not-working/) | ✅ answering | 100.0% | HTTP 200 |
 | [MP3Juices](https://audiofetcher.com/alternatives/) | ↪️ redirects | 100.0% | → tubidy.cc |
-| [FLVTO](https://audiofetcher.com/alternatives/flvto-not-working/) | 🚫 no longer a converter | 75.0% | HTTP 200 |
+| [FLVTO](https://audiofetcher.com/alternatives/flvto-not-working/) | 🚫 no longer a converter | 100.0% | HTTP 200 |
 | [2conv](https://audiofetcher.com/alternatives/2conv-not-working/) | 🚫 no longer a converter | 100.0% | HTTP 200 |
 | [OnlineVideoConverter](https://audiofetcher.com/alternatives/) | ↪️ redirects | 100.0% | → google.com |
 | [cobalt](https://audiofetcher.com/alternatives/cobalt-not-working/) | 🚫 no YouTube support | 100.0% | HTTP 200 |
