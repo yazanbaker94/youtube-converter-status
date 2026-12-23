@@ -5,14 +5,14 @@ Y2Mate, YTMP3, CnvMP3, SaveFrom and the rest come and go: domains move, get seiz
 ## Status right now
 
 <!-- status:start -->
-_Last checked 2026-12-23 01:24 UTC from GitHub Actions. Each name links to our page about that site, or to the overview of all of them. Live every 10 minutes: [audiofetcher.com/alternatives](https://audiofetcher.com/alternatives/)._
+_Last checked 2026-12-23 10:03 UTC from GitHub Actions. Each name links to our page about that site, or to the overview of all of them. Live every 10 minutes: [audiofetcher.com/alternatives](https://audiofetcher.com/alternatives/)._
 
 | Site | Status right now | Answered (24 h) | Details |
 |---|---|---|---|
 | [CnvMP3](https://audiofetcher.com/alternatives/cnvmp3-not-working/) | ❌ not answering | 0.0% | domain no longer exists (DNS) |
 | [NoTube](https://audiofetcher.com/alternatives/notube-not-working/) | ✅ answering | 100.0% | HTTP 200 |
 | [SaveFrom.net](https://audiofetcher.com/alternatives/savefrom-not-working/) | ✅ answering | 100.0% | HTTP 200 |
-| [YTMP3](https://audiofetcher.com/alternatives/ytmp3-not-working/) | ↪️ redirects | 100.0% | → ytmp3s.org |
+| [YTMP3](https://audiofetcher.com/alternatives/ytmp3-not-working/) | ↪️ redirects | 100.0% | → ytmp3.click |
 | [Y2Mate](https://audiofetcher.com/alternatives/y2mate-shut-down/) | ⛔ shutdown notice | 100.0% | HTTP 200 |
 | [YT1s](https://audiofetcher.com/alternatives/yt1s-shut-down/) | ⛔ shutdown notice | 100.0% | HTTP 200 |
 | [Loader.to](https://audiofetcher.com/alternatives/loader-not-working/) | ✅ answering | 100.0% | HTTP 200 |
