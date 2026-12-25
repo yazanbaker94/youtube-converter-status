@@ -5,7 +5,7 @@ Y2Mate, YTMP3, CnvMP3, SaveFrom and the rest come and go: domains move, get seiz
 ## Status right now
 
 <!-- status:start -->
-_Last checked 2026-12-25 01:20 UTC from GitHub Actions. Each name links to our page about that site, or to the overview of all of them. Live every 10 minutes: [audiofetcher.com/alternatives](https://audiofetcher.com/alternatives/)._
+_Last checked 2026-12-25 10:35 UTC from GitHub Actions. Each name links to our page about that site, or to the overview of all of them. Live every 10 minutes: [audiofetcher.com/alternatives](https://audiofetcher.com/alternatives/)._
 
 | Site | Status right now | Answered (24 h) | Details |
 |---|---|---|---|
@@ -28,7 +28,7 @@ _Last checked 2026-12-25 01:20 UTC from GitHub Actions. Each name links to our p
 | [SSSTik](https://audiofetcher.com/alternatives/ssstik-not-working/) | ✅ answering | 100.0% | HTTP 200 |
 | [SaveTik](https://audiofetcher.com/alternatives/savetik-not-working/) | ✅ answering | 100.0% | HTTP 200 |
 | [MusicallyDown](https://audiofetcher.com/alternatives/) | ✅ answering | 100.0% | HTTP 200 |
-| [TikTokio](https://audiofetcher.com/alternatives/) | ✅ answering | 75.0% | HTTP 200 |
+| [TikTokio](https://audiofetcher.com/alternatives/) | ✅ answering | 100.0% | HTTP 200 |
 | [KlickAud](https://audiofetcher.com/alternatives/klickaud-not-working/) | ✅ answering | 100.0% | HTTP 200 |
 | [SoundCloudMP3.org](https://audiofetcher.com/alternatives/) | ↪️ redirects | 100.0% | → soundcloud.4kdownload.com |
 | [Scloud Downloader](https://audiofetcher.com/alternatives/) | ✅ answering | 100.0% | HTTP 200 |
