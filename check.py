@@ -10,7 +10,9 @@ States
   notice      it shows a seizure or shutdown notice
   repurposed  the domain answers but no longer offers a YouTube converter (checked only for sites seen changing);
               reason "no-youtube" when the site still works for other platforms but dropped YouTube
-  down        no answer, a timeout, a DNS failure or a server error (5xx)
+  down        no answer, a timeout, a DNS failure or a server error (5xx), twice in a row, 15 seconds apart
+A server that takes the connection and then hangs up on this check twice is "up" with guarded=true: it is there and turns
+automated visits away, while a browser gets the page. YTMP3 and MP3Juices do that since December 26, 2026.
 A certificate we can't verify is retried without verification and reported as tls="untrusted" instead of down.
 
 Writes (paths relative to this file unless overridden):
@@ -24,6 +26,7 @@ Code: MIT. Data: CC BY 4.0, credit "AudioFetcher (audiofetcher.com)".
 from __future__ import annotations
 
 import calendar
+import http.client
 import json
 import os
 import re
@@ -46,6 +49,11 @@ VANTAGE = os.environ.get("STATUS_VANTAGE", "GitHub Actions")
 HISTORY_SEC = 24 * 3600
 DAILY_DAYS = 400
 TIMEOUT = 12
+RETRY_AFTER = 15
+HUNG_UP = {"ConnectionResetError", "RemoteDisconnected"}
+# Behind Cloudflare a server that hangs up looks like error 520, and so does real trouble. It counts only for sites that opened in
+# a real browser while automated visits got the 520 (looked at by hand on 2026-12-26).
+SEEN_OPEN_BEHIND_520 = {"mp3juices.cc"}
 USER_AGENT = "Mozilla/5.0 (compatible; ConverterStatus/1.0; +https://github.com/yazanbaker94/youtube-converter-status)"
 # name, address checked, and its page under audiofetcher.com/alternatives/ ("" = no page of its own, the overview is linked)
 TARGETS = {
@@ -61,7 +69,7 @@ TARGETS = {
     "2conv": ("2conv", "https://2conv.com/", "2conv-not-working"),
     "onlinevideoconverter": ("OnlineVideoConverter", "https://onlinevideoconverter.com/", ""),
     "cobalt": ("cobalt", "https://cobalt.tools/", "cobalt-not-working"),
-    "ezmp3": ("EzMP3", "https://ezmp3.cc/", ""),
+    "ezmp3": ("EzMP3", "https://ezmp3.cc/", "ezmp3-not-working"),
     "savetube": ("SaveTube", "https://savetube.me/", ""),
     "x2download": ("X2Download", "https://x2download.app/", "x2download-not-working"),
     # TikTok and SoundCloud downloaders (added 2026-10-26).
@@ -114,21 +122,39 @@ def fetch(url: str, context: ssl.SSLContext) -> tuple[int, str, str, str]:
             body = exc.read(65536).decode("utf-8", "replace")
         except Exception:  # noqa: BLE001
             body = ""
-    except (urllib.error.URLError, socket.timeout, TimeoutError, ssl.SSLError, ConnectionError, OSError) as exc:
+    except http.client.IncompleteRead as exc:  # broke off in the middle of the page: what did arrive counts
+        body = exc.partial.decode("utf-8", "replace")
+        error = "" if body else "IncompleteRead"
+    except Exception as exc:  # noqa: BLE001 - one odd answer must not stop the check of the other sites
         reason = getattr(exc, "reason", exc)
         error = type(reason).__name__ if not isinstance(reason, str) else reason
     return code, final, body, error
 
 
+def hangs_up(url: str, code: int, error: str, context: ssl.SSLContext) -> bool:
+    """The server took the connection, heard the question and cut the line."""
+    host = urlsplit(url).hostname or ""
+    if code == 520:
+        return site(host) in SEEN_OPEN_BEHIND_520
+    if error not in HUNG_UP:
+        return False
+    try:
+        with socket.create_connection((host, 443), timeout=TIMEOUT) as line, context.wrap_socket(line, server_hostname=host):
+            return True
+    except (OSError, ValueError):
+        return False
+
+
 def check(url: str, expect_converter: bool = False, expect_youtube: bool = False) -> dict:
     started = time.monotonic()
-    code, final, body, error = fetch(url, ssl.create_default_context())
+    context = ssl.create_default_context()
+    code, final, body, error = fetch(url, context)
     tls = ""
     if error == "SSLCertVerificationError":
-        unverified = ssl.create_default_context()
-        unverified.check_hostname = False
-        unverified.verify_mode = ssl.CERT_NONE
-        code, final, body, error = fetch(url, unverified)
+        context = ssl.create_default_context()
+        context.check_hostname = False
+        context.verify_mode = ssl.CERT_NONE
+        code, final, body, error = fetch(url, context)
         tls = "untrusted"
     ms = round((time.monotonic() - started) * 1000)
     final_host = site(urlsplit(final).hostname or "")
@@ -151,7 +177,27 @@ def check(url: str, expect_converter: bool = False, expect_youtube: bool = False
               "tls": tls}
     if reason:
         result["reason"] = reason
+    if state == "down" and hangs_up(url, code, error, context):
+        result["cut"] = True
     return result
+
+
+def look(key: str) -> dict:
+    return check(TARGETS[key][1], key in EXPECT_CONVERTER, key in EXPECT_YOUTUBE)
+
+
+def check_all() -> dict:
+    """Every site once, the silent ones a second time: one request that hangs is not an outage."""
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        results = dict(zip(TARGETS, pool.map(look, TARGETS)))
+        silent = [key for key, result in results.items() if result["state"] == "down"]
+        if silent:
+            time.sleep(RETRY_AFTER)
+            for key, second in zip(silent, pool.map(look, silent)):
+                if second.pop("cut", False) and results[key].get("cut"):
+                    second.update(state="up", guarded=True)
+                results[key] = second
+    return results
 
 
 def youtube_supported(url: str) -> bool | None:
@@ -218,7 +264,7 @@ def readme_table(payload: dict) -> str:
     for key, t in payload["targets"].items():
         errors = {"gaierror": "domain no longer exists (DNS)", "timeout": "timed out", "TimeoutError": "timed out",
                   "ConnectionRefusedError": "connection refused", "ConnectionResetError": "connection reset"}
-        detail = f"→ {t['finalHost']}" if t["finalHost"] else (f"HTTP {t['code']}" if t["code"] else errors.get(t["error"], t["error"]))
+        detail = "hangs up on automated checks; a browser gets in" if t.get("guarded") else f"→ {t['finalHost']}" if t["finalHost"] else (f"HTTP {t['code']}" if t["code"] else errors.get(t["error"], t["error"]))
         slug = TARGETS[key][2]
         page = f"https://audiofetcher.com/alternatives/{slug}/" if slug else "https://audiofetcher.com/alternatives/"
         label = "🚫 no YouTube support" if t.get("reason") == "no-youtube" else LABELS.get(t["state"], t["state"])
@@ -269,8 +315,7 @@ def main() -> None:
     now = int(time.time())
     history = load(STATE, {})
     daily = load(DAILY, {})
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        results = dict(zip(TARGETS, pool.map(lambda key: check(TARGETS[key][1], key in EXPECT_CONVERTER, key in EXPECT_YOUTUBE), TARGETS)))
+    results = check_all()
     apply_service_lists(results)
     targets = {}
     for key, (name, url, _slug) in TARGETS.items():
