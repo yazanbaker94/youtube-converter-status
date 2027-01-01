@@ -5,7 +5,7 @@ Y2Mate, YTMP3, CnvMP3, SaveFrom and the rest come and go: domains move, get seiz
 ## Status right now
 
 <!-- status:start -->
-_Last checked 2026-12-31 23:37 UTC from GitHub Actions. Each name links to our page about that site, or to the overview of all of them. Live every 10 minutes: [audiofetcher.com/alternatives](https://audiofetcher.com/alternatives/)._
+_Last checked 2027-01-01 06:56 UTC from GitHub Actions. Each name links to our page about that site, or to the overview of all of them. Live every 10 minutes: [audiofetcher.com/alternatives](https://audiofetcher.com/alternatives/)._
 
 | Site | Status right now | Answered (24 h) | Details |
 |---|---|---|---|
@@ -90,7 +90,7 @@ A faster live feed (every 10 minutes, from a server in Canada) is at `https://au
 
 **The test of 56 converters** as a table: [results.csv](https://audiofetcher.com/research/safe-youtube-to-mp3-converters/results.csv). **The converters that 92 "best converter" lists recommend**, and which of them still exist: [addresses.csv](https://audiofetcher.com/research/best-youtube-to-mp3-converters/addresses.csv) ([about it](https://audiofetcher.com/research/best-youtube-to-mp3-converters/)).
 
-**Monthly reports:** [audiofetcher.com/reports](https://audiofetcher.com/reports/) sums up which converters worked, moved or disappeared each month. <!-- report:start -->Latest: [State of YouTube Converters, November 2026](https://audiofetcher.com/reports/youtube-converters-2026-11/) ([CSV](https://audiofetcher.com/reports/youtube-converters-2026-11/data.csv)).<!-- report:end -->
+**Monthly reports:** [audiofetcher.com/reports](https://audiofetcher.com/reports/) sums up which converters worked, moved or disappeared each month. <!-- report:start -->Latest: [State of YouTube Converters, December 2026](https://audiofetcher.com/reports/youtube-converters-2026-12/) ([CSV](https://audiofetcher.com/reports/youtube-converters-2026-12/data.csv)).<!-- report:end -->
 
 ## Run it yourself
 
